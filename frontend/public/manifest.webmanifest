@@ -1,0 +1,9 @@
+{
+  "name": "MealPrep Smart Food",
+  "short_name": "MealPrep",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ed",
+  "theme_color": "#2e5f4b",
+  "icons": []
+}
